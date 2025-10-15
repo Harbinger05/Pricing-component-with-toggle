@@ -52,10 +52,10 @@ body {
     height: 24px;
     border-radius: 50%;
     background-color: hsl(240, 78%, 98%);
+    transition: all 0.4s ease;
 }
 
 .move {
-    transition: all 0.4s ease;
     transform: translateX(25px);
 }
 
